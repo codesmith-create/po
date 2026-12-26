@@ -10,7 +10,7 @@ python app.py
 Open `http://127.0.0.1:5000` in your browser.
 
 ## Deploy to Render (`https://messegex.onrender.com`)
-The root `render.yaml` defines the `messegex` web service, its health check, and the commands needed to run it. In Render, create a new Blueprint Instance from this repository and deploy the `messegex` service. Once the deploy is live, check `https://messegex.onrender.com/health`.
+The root `render.yaml` defines the `messegex` web service and the commands needed to run it. In Render, create a new Blueprint Instance from this repository and deploy the `messegex` service.
 
 ## Media / Sound Cue Files (Optional)
 Place any of these files in the **same root folder** as `index.html` and `app.py` (no subfolder needed):
